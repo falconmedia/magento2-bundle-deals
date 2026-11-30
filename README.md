@@ -1,5 +1,7 @@
 # FalconMedia_BundleDeals
 
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/falconmedia/magento2-bundle-deals.svg)](https://packagist.org/packages/falconmedia/magento2-bundle-deals)
+
 Bundle deals ("better together") for Magento 2 / Hyvä: a set of equal members, each filled by products that match
 catalog conditions. Every member product can be the entry point: its product page shows the other members, the
 shopper picks size/colour per product and adds the whole set in one request. The discount runs through native cart
